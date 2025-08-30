@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-groq
+python-dotenv
+ipykernel
+pandas
+SQLAlchemy
+validators==0.28.1
+unstructured
+numexpr
+huggingface_hub
